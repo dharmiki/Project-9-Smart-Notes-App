@@ -76,7 +76,7 @@ export default function Notes() {
 
   return (
     <div className="min-h-screen bg-[#F1F3F4]">
-      {/* --- Navbar --- */}
+     
       <header className="bg-white shadow-sm sticky top-0 z-10">
         <div className="flex items-center px-6 py-3">
           <img
